@@ -1,0 +1,138 @@
+/* OVERRIDE DE BOOTSTRAP  */
+
+body .btn-primary {
+    background-color: #23a2cd !important; 
+    border-color: #23a2cd !important; 
+}
+body .btn-primary:hover, body .btn-primary:active, body .btn-primary:focus {
+    background-color: #FFF !important; 
+    border-color: #FFF !important; 
+    color: #23a2cd;
+}
+
+body .btn-secondary {
+    background-color: #FFF !important; 
+    border-color: #FFF !important; 
+    color: #23a2cd;
+}
+body .btn-secondary:hover, body .btn-secondary:active, body .btn-secondary:focus {
+    background-color: #23a2cd !important; 
+    border-color: #23a2cd !important; 
+    color: #fff;
+}
+
+
+
+/* CSS à moi */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-image: url('/images/morskie_oko.jpg');
+    background-size: cover;
+}
+.navbar {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+.navbar .logo img {
+    max-width: 80px;
+}
+.navbar .dropdown .dropdown-item:hover {
+    color: #23a2cd;
+}
+body h1, body h2 {
+    color: #FFF;
+    text-shadow: 3px 3px 2px rgba(0, 0, 0, 0.3);
+}
+body .itemScrumboard {
+    text-decoration: none;
+}
+body .itemScrumboard h3 {
+    min-height: 65px;
+}
+body p {
+    color: #000;
+}
+body .transparent {
+    padding: 15px; 
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+/* BARRE DE PROGRESSION  */
+
+.progress-container {
+    background-color: rgba(255, 255, 255);
+    border-radius: 25px;
+    padding: 3px;
+    margin: 15px 0;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.progress-bar-custom {
+    background-color: #23a2cd;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    font-size: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-bar-custom::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+}
+.progress-text {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+@keyframes shimmer {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+
+#addScrumboard {
+    font-size: 155px;
+    font-weight: 100;
+    cursor: pointer;
+}
+
+.etat {
+    min-width: 300px !important;
+    width: 300px;
+}
+
+.tache {
+    text-decoration: none;
+}
+.tache h6 {
+    max-width: 80%;
+}
+.tache img {
+    height: 20px;
+    width: 17px;
+    margin-left: 8px;
+}
+.tache p {
+    font-size: 12px;
+}
+.tache .tempsPasse, .tache .estimation {
+    font-size: 12px;
+}
+.tache .fleche {
+    width: 30px;
+    height: auto;
+    margin: 5px 0;
+}
+.tache .fleche.previous {
+    transform: rotate(180deg);
+}

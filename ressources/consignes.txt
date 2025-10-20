@@ -1,0 +1,14 @@
+- gérer l'ordre des tâches (incrémenter les positions lorsqu'on insère puis intégrer la nouvelle tâche au bon endroit dans la colonne)
+
+
+Factorisation : 
+
+- Connexion à la base de données
+- Pourcentage de completion
+- Formattage de la date 
+
+
+
+- Factoriser l'affichage des scrumboards sur l'index.php
+- Réutiliser le formulaire de profil ou d'inscription
+
